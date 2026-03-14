@@ -13,11 +13,11 @@
 ---
 
 ### 🚀 About Me
-- 🔭 I’m currently working on **PROJECT_NAME**
-- 🌱 I’m learning **TECHNOLOGIES**
-- 💬 Ask me about **SKILLS**
-- 📫 How to reach me: **YOUR_EMAIL**
-- ⚡ Fun fact: **YOUR_FACT**
+- 🔭 I’m currently working on **CMS**
+- 🌱 I’m learning **Python**
+- 💬 Ask me about **Node.js, Angular, React, Java**
+- 📫 How to reach me: **sabeelijaz07@gmail.com**
+- ⚡ Fun fact: **I love hiking and have climbed peaks in Pakistan while brainstorming app ideas.**
 
 ---
 
@@ -44,7 +44,7 @@
 
 ### 🌐 Connect with Me
 <p align="left">
-<a href="https://linkedin.com/in/YOUR_LINKEDIN" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" alt="linkedin" height="30" width="40" /></a>
-<a href="https://twitter.com/YOUR_TWITTER" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" alt="twitter" height="30" width="40" /></a>
-<a href="https://instagram.com/YOUR_INSTAGRAM" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" alt="instagram" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/sabeel-ijaz" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" alt="linkedin" height="30" width="40" /></a>
+<a href="https://twitter.com/sabeel_ijaz" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" alt="twitter" height="30" width="40" /></a>
+<a href="https://instagram.com/sabeel.ijaz" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" alt="instagram" height="30" width="40" /></a>
 </p>
