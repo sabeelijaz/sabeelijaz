@@ -29,6 +29,7 @@
 ---
 
 ### 🔥 Top Languages
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sabeelijaz&layout=compact&langs_count=8&theme=github_dark)
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabeelijaz&layout=compact&theme=radical" alt="Top Languages" />
 </p>
